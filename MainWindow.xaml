@@ -1,0 +1,109 @@
+﻿<Window x:Class="DigitalFishing.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DigitalFishing"
+        mc:Ignorable="d"
+        Title="DigitalFishing - Gestion des pigistes" Height="571" Width="736">
+    <Grid Margin="0,0,3.6,0.2">
+
+        <TabControl x:Name="tabControl" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Width="710">
+            <TabItem Header="Contrats">
+                <Grid Background="#FFE5E5E5" VerticalAlignment="Top" Height="500">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="7*"/>
+                        <ColumnDefinition Width="57*"/>
+                    </Grid.ColumnDefinitions>
+                    <DataGrid x:Name="DtgContrat" HorizontalAlignment="Left" VerticalAlignment="Top" Height="450" Width="255" AutoGenerateColumns="True" ItemsSource="{Binding}" SelectionChanged="DtgContrat_SelectionChanged" Grid.ColumnSpan="2"/>
+                    <TextBox x:Name="TxtNumContrat" HorizontalAlignment="Left" Height="23" Margin="269,40,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" FontSize="14.667" FontWeight="Bold" Grid.Column="1"/>
+                    <Label x:Name="LblNumContrat" Content="Numéro de contrat" HorizontalAlignment="Left" Margin="269,15,0,0" VerticalAlignment="Top" Width="115" Grid.Column="1"/>
+                    <ComboBox x:Name="CboEtatContrat" HorizontalAlignment="Left" Margin="463,40,0,0" VerticalAlignment="Top" Width="155" Grid.Column="1">
+                        <ComboBoxItem Content="Contrat à récupérer" Background="#FFEF4242"/>
+                        <ComboBoxItem Content="Contrat récupéré" Background="#FFEF4242"/>
+                        <ComboBoxItem Content="Paiment à faire" Background="#FFD09F29"/>
+                        <ComboBoxItem Content="Paiement effectué" Background="#FF22B329"/>
+                    </ComboBox>
+                    <ComboBox x:Name="CboPigiste" HorizontalAlignment="Left" Margin="463,92,0,0" VerticalAlignment="Top" Width="155" Grid.Column="1"/>
+                    <TextBox x:Name="TxtMontantBrutContrat"  PreviewTextInput="TxtOnlyNumbers_PreviewTextInput" HorizontalAlignment="Left" Height="23" Margin="269,147,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" TextChanged="TxtMontantBrutContrat_TextChanged" Grid.Column="1"/>
+                    <TextBox x:Name="TxtMontantNetContrat"  PreviewTextInput="TxtOnlyNumbers_PreviewTextInput" HorizontalAlignment="Left" Height="23" Margin="269,201,0,0" TextWrapping="Wrap" IsReadOnly="True" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <ComboBox x:Name="CboMagazine" HorizontalAlignment="Left" Margin="463,146,0,0" VerticalAlignment="Top" Width="155" Grid.Column="1"/>
+                    <CheckBox x:Name="ChkAgessa" Content="Déclaration AGESSA" HorizontalAlignment="Left" Margin="463,216,0,0" VerticalAlignment="Top" Height="20" Width="150" Grid.Column="1"/>
+                    <Button x:Name="BtnModifierContrat" Content="Modifier" HorizontalAlignment="Left" Margin="463,296,0,0" VerticalAlignment="Top" Width="155" Click="BtnModifierContrat_Click" Grid.Column="1"/>
+                    <Button x:Name="BtnAjouterContrat" Content="Ajouter" HorizontalAlignment="Left" Margin="463,272,0,0" VerticalAlignment="Top" Width="155" Click="BtnAjouterContrat_Click" Grid.Column="1"/>
+                    <Button x:Name="BtnSupprimerContrat" Content="Supprimer" HorizontalAlignment="Left" Margin="463,321,0,0" VerticalAlignment="Top" Width="155" Height="20" Click="BtnSupprimerContrat_Click" Grid.Column="1"/>
+                    <Label x:Name="LblMontantBrutContrat" Content="Montant Brut" HorizontalAlignment="Left" Margin="269,121,0,0" VerticalAlignment="Top" Width="115" Grid.Column="1"/>
+                    <Label x:Name="LblMontantNetContrat" Content="Montant Net" HorizontalAlignment="Left" Margin="269,175,0,0" VerticalAlignment="Top" Width="115" Grid.Column="1"/>
+                    <Label x:Name="LblEtatContrat" Content="Etat du contrat" HorizontalAlignment="Left" Margin="463,15,0,0" VerticalAlignment="Top" Width="115" Grid.Column="1"/>
+                    <Label x:Name="LblPigisteContrat" Content="Pigiste" HorizontalAlignment="Left" Margin="463,66,0,0" VerticalAlignment="Top" Width="115" Grid.Column="1"/>
+                    <Label x:Name="LblMagazineContrat" Content="Magazine" HorizontalAlignment="Left" Margin="463,120,0,0" VerticalAlignment="Top" Width="115" Grid.Column="1"/>
+                    <CheckBox x:Name="ChkFacture" Content="Facture" HorizontalAlignment="Left" Margin="463,191,0,0" VerticalAlignment="Top" Height="20" Width="155" Grid.Column="1"/>
+                    <ComboBox x:Name="CboFiltreMagazine" HorizontalAlignment="Left" Margin="10,455,0,0" VerticalAlignment="Top" Width="120" Grid.ColumnSpan="2"/>
+                    <ComboBox x:Name="CboFiltrePigiste" HorizontalAlignment="Left" Margin="58,455,0,0" VerticalAlignment="Top" Width="120" Grid.Column="1"/>
+                    <Button x:Name="BtnFiltrer" Content="Filtrer" HorizontalAlignment="Left" Margin="183,455,0,0" VerticalAlignment="Top" Width="75" Click="BtnFiltrer_Click" Grid.Column="1"/>
+                    <Button x:Name="BtnReinitialiser" Content="Réinitialiser" HorizontalAlignment="Left" Margin="263,455,0,0" VerticalAlignment="Top" Width="75" Click="BtnReinitialiser_Click" Grid.Column="1"/>
+
+                    <TextBox x:Name="TxtLettreAccordContrat" HorizontalAlignment="Left" Height="23" Margin="269,92,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150"  Grid.Column="1"/>
+                    <Label x:Name="LblLettreAccordContrat" Content="Référence Lettre Accord" HorizontalAlignment="Left" Margin="269,66,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+
+                </Grid>
+            </TabItem>
+            <TabItem Header="Magazine">
+                <Grid Background="#FFE5E5E5" VerticalAlignment="Top" Height="500">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="20*"/>
+                        <ColumnDefinition Width="125*"/>
+                        <ColumnDefinition Width="559*"/>
+                    </Grid.ColumnDefinitions>
+                    <DataGrid x:Name="DtgMagazine" HorizontalAlignment="Left" VerticalAlignment="Top" Height="450" Width="255" AutoGenerateColumns="True" ItemsSource="{Binding}" SelectionChanged="DtgMagazine_SelectionChanged" Grid.ColumnSpan="3"/>
+                    <TextBox x:Name="TxtNumMagazine" HorizontalAlignment="Center" Height="23" Margin="0,40,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" FontSize="14.667" FontWeight="Bold" Grid.Column="2"/>
+                    <Label x:Name="LblNumMagazine" Content="Numéro de magazine" HorizontalAlignment="Center" Margin="0,15,0,0" VerticalAlignment="Top" Width="150" Grid.Column="2" Height="26"/>
+                    <DatePicker x:Name="DtpBouclageMagazine" HorizontalAlignment="Left" Margin="372,39,0,0" VerticalAlignment="Top" Grid.Column="2" Height="24" Width="149"/>
+                    <DatePicker x:Name="DtpParutionMagazine" HorizontalAlignment="Left" Margin="372,107,0,0" VerticalAlignment="Top" Grid.Column="2" Height="24" Width="149"/>
+                    <Label x:Name="LblBouclageMagazine" Content="Date de bouclage" HorizontalAlignment="Left" Margin="372,13,0,0" VerticalAlignment="Top" Width="150" Grid.Column="2" Height="26"/>
+                    <Label x:Name="LblParutionMagazine" Content="Date de parution" HorizontalAlignment="Left" Margin="372,81,0,0" VerticalAlignment="Top" Width="150" Grid.Column="2" Height="26"/>
+                    <TextBox x:Name="TxtBudgetMagazine"  PreviewTextInput="TxtOnlyNumbers_PreviewTextInput" HorizontalAlignment="Center" Height="23" Margin="0,108,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="2"/>
+                    <Label x:Name="LblBudgetMagazine" Content="Budget" HorizontalAlignment="Center" Margin="0,81,0,0" VerticalAlignment="Top" Width="150" Grid.Column="2" Height="26"/>
+                    <Button x:Name="BtnModifierMagazine" Content="Modifier" HorizontalAlignment="Left" Margin="388,296,0,0" VerticalAlignment="Top" Width="155" Click="BtnModifierMagazine_Click" Grid.Column="2" Height="20"/>
+                    <Button x:Name="BtnAjouterMagazine" Content="Ajouter" HorizontalAlignment="Left" Margin="388,272,0,0" VerticalAlignment="Top" Width="155" Click="BtnAjouterMagazine_Click" Grid.Column="2" Height="20"/>
+                    <Button x:Name="BtnSupprimerMagazine" Content="Supprimer" HorizontalAlignment="Left" Margin="388,321,0,0" VerticalAlignment="Top" Width="155" Height="20" Click="BtnSupprimerMagazine_Click" Grid.Column="2"/>
+                    <Label x:Name="LblPaiementMagazine" Content="Date de paiement" HorizontalAlignment="Left" Margin="372,156,0,0" VerticalAlignment="Top" Width="150" Grid.Column="2" Height="26"/>
+                    <DatePicker x:Name="DtpPaiementMagazine" HorizontalAlignment="Left" Margin="372,187,0,0" VerticalAlignment="Top" Grid.Column="2" Height="24" Width="149"/>
+
+                </Grid>
+            </TabItem>
+            <TabItem Header="Pigiste">
+                <Grid Background="#FFE5E5E5" VerticalAlignment="Top" Height="500">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="45*"/>
+                        <ColumnDefinition Width="307*"/>
+                    </Grid.ColumnDefinitions>
+                    <DataGrid x:Name="DtgPigiste" HorizontalAlignment="Left" VerticalAlignment="Top" Height="450" Width="255" AutoGenerateColumns="True" ItemsSource="{Binding}" SelectionChanged="DtgPigiste_SelectionChanged" Grid.ColumnSpan="2"/>
+                    <TextBox x:Name="TxtNumPigiste" HorizontalAlignment="Left" Height="23" Margin="256,40,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" FontSize="14.667" FontWeight="Bold" Grid.Column="1"/>
+                    <Label x:Name="LabelNumPigiste" Content="Numéro de pigiste" HorizontalAlignment="Left" Margin="256,15,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <TextBox x:Name="TxtNomPigiste" PreviewTextInput="TxtOnlyLetters_PreviewTextInput" HorizontalAlignment="Left" Height="23" Margin="256,91,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <TextBox x:Name="TxtPrenomPigiste" PreviewTextInput="TxtOnlyLetters_PreviewTextInput" HorizontalAlignment="Left" Height="23" Margin="256,145,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblNomPigiste" Content="Nom" HorizontalAlignment="Left" Margin="256,65,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblPrenomPigiste" Content="Prénom" HorizontalAlignment="Left" Margin="256,119,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblNumPigiste" Content="Numéro de pigiste" HorizontalAlignment="Left" Margin="256,15,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <TextBox x:Name="TxtCPPigiste" HorizontalAlignment="Left" Height="23" Margin="454,91,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <TextBox x:Name="TxtVillePigiste" PreviewTextInput="TxtOnlyLetters_PreviewTextInput" HorizontalAlignment="Left" Height="23" Margin="454,145,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblCPPigiste" Content="Code Postal" HorizontalAlignment="Left" Margin="455,65,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblVillePigiste" Content="Ville" HorizontalAlignment="Left" Margin="455,119,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <TextBox x:Name="TxtAdressePigiste" HorizontalAlignment="Left" Height="23" Margin="454,40,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblAdressePigiste" Content="Adresse" HorizontalAlignment="Left" Margin="455,15,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Button x:Name="BtnModifierPigiste" Content="Modifier" HorizontalAlignment="Left" Margin="450,296,0,0" VerticalAlignment="Top" Width="155" Click="BtnModifierPigiste_Click" Grid.Column="1"/>
+                    <Button x:Name="BtnAjouterPigiste" Content="Ajouter" HorizontalAlignment="Left" Margin="450,272,0,0" VerticalAlignment="Top" Width="155" Click="BtnAjouterPigiste_Click" Grid.Column="1"/>
+                    <Button x:Name="BtnSupprimerPigiste" Content="Supprimer" HorizontalAlignment="Left" Margin="450,321,0,0" VerticalAlignment="Top" Width="155" Height="20" Click="BtnSupprimerPigiste_Click" Grid.Column="1"/>
+                    <TextBox x:Name="TxtNumSecuPigiste"  PreviewTextInput="TxtOnlyNumbers_PreviewTextInput" HorizontalAlignment="Left" Height="23" Margin="256,217,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblSecuPigiste" Content="Sécurité Sociale" HorizontalAlignment="Left" Margin="256,191,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblMailPigiste" Content="Email" HorizontalAlignment="Left" Margin="455,191,0,0" VerticalAlignment="Top" Grid.Column="1"/>
+                    <TextBox x:Name="TxtMailPigiste" HorizontalAlignment="Left" Height="23" Margin="455,217,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="149" Grid.Column="1"/>
+                    <TextBox x:Name="TxtContratCadrePigiste" HorizontalAlignment="Left" Height="23" Margin="256,273,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                    <Label x:Name="LblContratCadre" Content="Contrat Cadre" HorizontalAlignment="Left" Margin="256,247,0,0" VerticalAlignment="Top" Width="150" Grid.Column="1"/>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+    </Grid>
+</Window>

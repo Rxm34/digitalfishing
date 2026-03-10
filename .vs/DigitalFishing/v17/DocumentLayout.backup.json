@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "P:\\Documents\\DigitalFishing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|p:\\documents\\digitalfishing\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|solutionrelative:magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|P:\\Documents\\DigitalFishing\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|P:\\Documents\\DigitalFishing\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|P:\\Documents\\DigitalFishing\\bdd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|solutionrelative:bdd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|P:\\Documents\\DigitalFishing\\contrat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|solutionrelative:contrat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|P:\\Documents\\DigitalFishing\\pigiste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABD551D-DD16-4B6D-9454-E426ADDC091A}|DigitalFishing.csproj|solutionrelative:pigiste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Contrat.cs",
+              "DocumentMoniker": "P:\\Documents\\DigitalFishing\\Contrat.cs",
+              "RelativeDocumentMoniker": "Contrat.cs",
+              "ToolTip": "P:\\Documents\\DigitalFishing\\Contrat.cs",
+              "RelativeToolTip": "Contrat.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAYwGYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T09:58:29.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bdd.cs",
+              "DocumentMoniker": "P:\\Documents\\DigitalFishing\\Bdd.cs",
+              "RelativeDocumentMoniker": "Bdd.cs",
+              "ToolTip": "P:\\Documents\\DigitalFishing\\Bdd.cs",
+              "RelativeToolTip": "Bdd.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAADwv9cBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T09:15:12.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "P:\\Documents\\DigitalFishing\\Magazine.cs",
+              "RelativeDocumentMoniker": "Magazine.cs",
+              "ToolTip": "P:\\Documents\\DigitalFishing\\Magazine.cs",
+              "RelativeToolTip": "Magazine.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA2wDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T09:58:29.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pigiste.cs",
+              "DocumentMoniker": "P:\\Documents\\DigitalFishing\\Pigiste.cs",
+              "RelativeDocumentMoniker": "Pigiste.cs",
+              "ToolTip": "P:\\Documents\\DigitalFishing\\Pigiste.cs",
+              "RelativeToolTip": "Pigiste.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowE4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T09:58:29.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "P:\\Documents\\DigitalFishing\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "P:\\Documents\\DigitalFishing\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-29T09:58:29.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "P:\\Documents\\DigitalFishing\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "P:\\Documents\\DigitalFishing\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwDsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T09:58:29.719Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
